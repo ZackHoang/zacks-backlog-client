@@ -1,0 +1,32 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Header component > renders navigation links 1`] = `
+<div>
+  <header>
+    <h1>
+      zacks-backlog
+    </h1>
+    <div>
+      <a
+        data-discover="true"
+        href="/"
+      >
+        home
+      </a>
+      <a
+        data-discover="true"
+        href="/log-in"
+      >
+        log in
+      </a>
+      <a
+        data-discover="true"
+        href="/sign-up"
+      >
+        sign up
+      </a>
+    </div>
+  </header>
+  <main />
+</div>
+`;
